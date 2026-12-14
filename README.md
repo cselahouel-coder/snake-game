@@ -1,5 +1,7 @@
 # Snake Game
 
+> **Gameplay Demo:** [Watch Screen Recording (MP4)](Screen%20Recording%202026-12-12%20195025.mp4)
+
 A complete 2D Snake game built with Java Swing for a university OOP lab assignment. It uses only the standard Java JDK (`javax.swing.*`, `java.awt.*`, and `javax.sound.sampled.*`) - no external dependencies.
 
 ## Project Structure
